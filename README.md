@@ -17,7 +17,7 @@ A disciplina explora os principais conceitos teóricos e práticos dos diferente
 ### 🧠 Paradigmas Abordados
 - [x] **Imperativo & Estruturado** *(ex: BASIC, C)*
 - [x] **Orientado a Objetos (POO)** *(ex: C++, C#, Python, Ruby, JavaScript, Java)*
-- [ ] **Funcional** *(ex: Haskell, Lisp, Scheme)*
+- [x] **Funcional** *(ex: Haskell, Lisp, Scheme)*
 - [ ] **Lógico / Declarativo** *(ex: Prolog)*
 - [x] **Multiparadigma & Modernas** *(ex: Rust, Go, Python)*
 
@@ -37,5 +37,6 @@ A disciplina explora os principais conceitos teóricos e práticos dos diferente
 | **Relatório 9** | Ruby | Programação Orientada a Objetos (POO) |
 | **Relatório 10** | JavaScript | Programação Orientada a Objetos (POO) |
 | **Relatório 11** | Java | Programação Orientada a Objetos (POO) |
+| **Relatório 12** | Haskell | Programação Funcional (PF) |
 
 ---
