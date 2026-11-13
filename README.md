@@ -38,5 +38,6 @@ A disciplina explora os principais conceitos teóricos e práticos dos diferente
 | **Relatório 10** | JavaScript | Programação Orientada a Objetos (POO) |
 | **Relatório 11** | Java | Programação Orientada a Objetos (POO) |
 | **Relatório 12** | Haskell | Programação Funcional (PF) |
+| **Relatório 13** | Common Lisp | Programação Funcional (PF) |
 
 ---
