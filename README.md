@@ -18,7 +18,7 @@ A disciplina explora os principais conceitos teóricos e práticos dos diferente
 - [x] **Imperativo & Estruturado** *(ex: BASIC, C)*
 - [x] **Orientado a Objetos (POO)** *(ex: C++, C#, Python, Ruby, JavaScript, Java)*
 - [x] **Funcional** *(ex: Haskell, Lisp, Scheme)*
-- [ ] **Lógico / Declarativo** *(ex: Prolog)*
+- [x] **Lógico / Declarativo** *(ex: Prolog)*
 - [x] **Multiparadigma & Modernas** *(ex: Rust, Go, Python)*
 
 ---
@@ -39,5 +39,6 @@ A disciplina explora os principais conceitos teóricos e práticos dos diferente
 | **Relatório 11** | Java | Programação Orientada a Objetos (POO) |
 | **Relatório 12** | Haskell | Programação Funcional (PF) |
 | **Relatório 13** | Common Lisp | Programação Funcional (PF) |
+| **Relatório 14** | Prolog | Programação Lógica / Declarativa |
 
 ---
