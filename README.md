@@ -40,5 +40,6 @@ A disciplina explora os principais conceitos teóricos e práticos dos diferente
 | **Relatório 12** | Haskell | Programação Funcional (PF) |
 | **Relatório 13** | Common Lisp | Programação Funcional (PF) |
 | **Relatório 14** | Prolog | Programação Lógica / Declarativa |
+| **Relatório 15** | Prolog | Programação Lógica / Declarativa |
 
 ---
